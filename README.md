@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Lijin Thekkekara
-- 👀 I’m interested in software development and automation testing
-- 🌱 I’m currently learning Ruby on rails
+- 👀 I’m interested in automation testing 
+- 🌱 I’m currently learning Kotlin, and Terraform
 
 <!---
 lijinthekkekara12121991/lijinthekkekara12121991 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
